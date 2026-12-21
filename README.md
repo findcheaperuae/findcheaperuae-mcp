@@ -1,5 +1,8 @@
 # FindCheaperUAE MCP server
 
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/findcheaperuae/findcheaperuae-mcp)
+[![FindCheaperUAE MCP connector](https://glama.ai/mcp/connectors/com.findcheaperuae/prices/badges/score.svg)](https://glama.ai/mcp/connectors/com.findcheaperuae/prices)
+
 **UAE prices for AI assistants.** A public [Model Context Protocol](https://modelcontextprotocol.io) server that answers with live prices from 94 online stores in the United Arab Emirates (noon, Amazon.ae, Lulu, Sharaf DG, Union Coop, Virgin Megastore and many more): which store sells a product cheapest right now, delivery included, its price history, promo codes and recent price drops.
 
 - **Endpoint:** `https://findcheaperuae.com/mcp` (Streamable HTTP, protocol 2025-06-18, no key, no sign-up)
