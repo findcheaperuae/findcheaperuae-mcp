@@ -8,7 +8,9 @@
 - **Endpoint:** `https://findcheaperuae.com/mcp` (Streamable HTTP, protocol 2025-06-18, no key, no sign-up)
 - **Website:** [findcheaperuae.com](https://findcheaperuae.com) · **For AI:** [findcheaperuae.com/ai.html](https://findcheaperuae.com/ai.html)
 - **Registry:** `com.findcheaperuae/prices` in the official MCP registry
-- **ChatGPT:** the approved FindCheaperUAE app (search for it in ChatGPT)
+- **ChatGPT:** the approved [FindCheaperUAE app](https://chatgpt.com/plugins/plugin_asdk_app_6b1aff0a8a9081918253e709e2449c28)
+- **Claude:** in [Claude's connector directory](https://claude.ai/directory/54b1797c-8d9a-4011-b49d-2a0fb7b6404e)
+- **Open data:** [uae-price-data](https://github.com/findcheaperuae/uae-price-data), supermarket price levels, grocery prices and a discount check as CSV files
 
 This repository holds the documentation only; the server runs at the endpoint above.
 
@@ -64,6 +66,8 @@ All tools are read-only.
 | `find_uae_coupons` | Promo codes for UAE online stores, with their terms and expiry |
 | `get_product_price_history` | A product's price history at each store: lowest and highest seen, 30- and 90-day lows, number of changes |
 | `get_trending_uae_deals` | Recent price drops, each checked against the product's own history and the other stores' prices |
+| `list_uae_stores` | The stores compared, what each one sells and its delivery terms |
+| `list_uae_categories` | FindCheaperUAE's price pages by category, each with its lowest price |
 
 Example questions an assistant can answer with them:
 
